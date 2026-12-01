@@ -37,7 +37,7 @@ module.exports.run = async function({ api, event }) {
 │ 𝗖𝗢𝗡𝗧𝗔𝗖𝗧 𝗟𝗜𝗡𝗞𝗦
 ├───────────────
 │✈️ 𝗧𝗲𝗹𝗲𝗴𝗿𝗮𝗺 𝗖𝗵𝗮𝗻𝗻𝗲𝗹:
-│https://t.me/v4zrasehd
+│https://t.me/v4zrashed
 │💬 𝗧𝗲𝗹𝗲𝗴𝗿𝗮𝗺:
 │https://t.me/ZeroTeam12
 │▶️ 𝗬𝗼𝘂𝗧𝘂𝗯𝗲:

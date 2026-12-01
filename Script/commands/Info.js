@@ -46,7 +46,7 @@ module.exports.run = async function ({ api, event, args, Users, Threads }) {
 │
 ├─ 👑 𝗡𝗮𝗺𝗲 : 𝐕𝟒𝐙𝐑𝐀𝐒𝐇𝐃 (𝐑𝐚𝐬𝐡𝐞𝐝)
 ├─ ✈️ 𝗧𝗲𝗹𝗲𝗴𝗿𝗮𝗺 𝗖𝗵𝗮𝗻𝗻𝗲𝗹 :
-│ t.me/v4zrasehd
+│ t.me/v4zrashed
 ├─ 💬 𝗧𝗲𝗹𝗲𝗴𝗿𝗮𝗺 :
 │ t.me/ZeroTeam12
 ├─ ▶️ 𝗬𝗼𝘂𝗧𝘂𝗯𝗲 :

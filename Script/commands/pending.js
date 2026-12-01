@@ -27,7 +27,7 @@ ${global.config.PREFIX}admin
 
 ★ For any help or complaints, please contact admin ★
 ➤ 𝐓𝐞𝐥𝐞𝐠𝐫𝐚𝐦: https://t.me/ZeroTeam12
-➤ 𝐂𝐡𝐚𝐧𝐧𝐞𝐥: https://t.me/v4zrasehd
+➤ 𝐂𝐡𝐚𝐧𝐧𝐞𝐥: https://t.me/v4zrashed
 
 ❖⋆═══════════════════════⋆❖
       𝐁𝐨𝐭 𝐎𝐰𝐧𝐞𝐫 ➢ 𝐕𝟒𝐙𝐑𝐀𝐒𝐇𝐃`,
